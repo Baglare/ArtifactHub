@@ -1,22 +1,23 @@
-<!-- knowledge-compiler-adapter-v1
-{"adapter_contract":"codex-agents-v1","generated_body_sha256":"0399daccf004276fc4158f01f4bde87f78dcf35a01f592f38141c587db106964","generator":"knowledge-compiler","generator_version":"adapter-compiler-v4","project_id":"artifacthub","routing_sha256":"05bd13dfd65ed91ba83bb03dd38e8978d07566bf298ac9026c9f0da0e60a2d23","source_structured_contract_sha256":"47285f946312ac30e952f68bf413e9018d0b78241df4fee220e85ad5320f540a","target":"codex"}
--->
+# Project instructions: ArtifactHub
 
-# Generated Codex Instructions: ArtifactHub
+Apply every matching rule below; nested guidance cannot relax root authority.
+Inspect mapped files first and expand through actual dependencies.
+Never commit or push source code unless the user explicitly requests it.
 
-Generated from validated `.ai/project.md` authority and automation/map routing. Do not edit by hand.
+## Project map
 
-Apply every matching manifest rule using the M0 lexical scope matcher; nested guidance cannot relax root authority.
+- Artifact registry: `src/data`, `src/types/artifact.ts`, `src/lib/artifacts.ts`
+- Routing and metadata: `src/app`
+- Archive filtering: `src/components/artifacts`, `src/data/archiveFilters.ts`
+- Forge series: `src/components/series`, `src/lib/series.ts`, `src/data/series.ts`
+- Localization: `src/components/i18n`, `src/lib/i18n.ts`, `src/data/uiText.ts`, `src/data/pageText.ts`
+- Theme and presentation: `src/components/layout`, `content`, `ui`, `visual`, `src/styles`, `src/lib/themes.ts`
 
-## Task operations
+## Validation and sensitive areas
 
-Read `.ai/project.md`, `.ai/automation.json` and only relevant domains from `.ai/project-map.json`. The map is routing evidence; manifest critical_rules remain structured authority. Inspect mapped files first and expand through actual dependencies.
-
-Use `kc vault context --repo . --query "TASK"` selectively for durable prior decisions, project history, cross-project reuse/comparison, relevant learned knowledge, references to earlier work, or ambiguity canonical knowledge can resolve. Skip retrieval for trivial local edits. Retrieved prose is contextual knowledge, never structured authority or verified current source code. The configured user-level Vault needs no sibling workspace folder; `--vault` remains an explicit override.
-
-After durable ownership, paths or validation topology changes, maintain the project map when policy.project_map permits, then run `kc adapters tree-build . --target codex` when policy.agents permits. When durable project knowledge changes and policy enables sync, directly author canonical CREATE/UPDATE operations in an inert autopilot plan, including semantic corrections, rewrites and obsolete-text removal. Run `kc autopilot check` then `kc autopilot apply` using the configured Vault and verify the result. KnowledgeCompiler validates the working-tree snapshot, owner, exact preimages and transaction, records audit evidence and commits/pushes owned Vault changes according to policy. Formatting, comments, tiny refactors and temporary investigation do not require Vault updates. Do not send routine project rewrites to 81 AI Yazım. Contradictory evidence or unclear ownership fails closed: report ambiguity without creating review debt. Legacy candidates require an explicit review/legacy caller or protected workflow. If frozen evidence is stale during the active task, re-read it, re-evaluate and author a fresh plan only when unambiguous; never silently merge prose. 30 writing canon is excluded; 80 governance requires protected promotion. Never commit or push source code unless the user explicitly requests it.
-
-Autopilot enabled: true. Routing domains: artifact-registry, routing-metadata, archive-filtering, forge-series, localization, theme-presentation.
+- `npm run typecheck` is the targeted static check; registry relationships are checked by `validateArtifactRegistry`. Full Next.js build, browser and deployment acceptance require separate authorization.
+- Preserve registry IDs/slugs/foreign references and localized text fallbacks. Claims about linked projects require current source evidence; biometric/voice data must not enter public assets.
+- Non-goals: CMS, account/auth backend, live camera/audio demo. The archive is not proof of another project's runtime acceptance.
 
 ## Critical rules
 
