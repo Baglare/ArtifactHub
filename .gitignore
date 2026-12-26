@@ -25,6 +25,3 @@ pnpm-debug.log*
 
 # TypeScript
 tsconfig.tsbuildinfo
-
-# KnowledgeCompiler local operational state
-.knowledge-compiler/
