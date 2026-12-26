@@ -1,13 +1,8 @@
 # Project instructions: ArtifactHub
 
-Görevle ilgili kaynaklardan başla, mevcut mimariyi ve kullanıcı değişikliklerini koru.
-Yalnız hızlı, yerel ve hedefli doğrulama yap; çalıştırılmayan kontrolleri belirt.
-Commit, push ve pull request işlemlerini uygun yerlerde kendi takdirinle yap; deployment ve uzak servis mutasyonu için sor.
-İş bitince (PR birleşti ya da iptal edildi) açtığın worktree'yi ve dalı aynı oturumda temizle; birleşmiş dal GitHub'da da silinir.
-
-## Avenox V3 kapsamı
-
-Bu çalışma alanında `C:\AvenoxBrain\AGENTS.md` içindeki Avenox V3 hafıza protokolünü uygula. İlgili proje bilgisini seçici oku; önemli karar, doğrulanmış gelişme ve anlamlı iş sonucunu V3 note-read/note-edit veya note-create ve receipt yoluyla ek onay istemeden kaydet. Küçük işlemler için kayıt üretme; sırları kaydetme.
+Apply every matching rule below; nested guidance cannot relax root authority.
+Inspect mapped files first and expand through actual dependencies.
+Never commit or push source code unless the user explicitly requests it.
 
 ## Project map
 
@@ -21,7 +16,7 @@ Bu çalışma alanında `C:\AvenoxBrain\AGENTS.md` içindeki Avenox V3 hafıza p
 ## Validation and sensitive areas
 
 - `npm run typecheck` is the targeted static check; registry relationships are checked by `validateArtifactRegistry`. Full Next.js build, browser and deployment acceptance require separate authorization.
-- Claims about linked projects require current source evidence.
+- Preserve registry IDs/slugs/foreign references and localized text fallbacks. Claims about linked projects require current source evidence; biometric/voice data must not enter public assets.
 - Non-goals: CMS, account/auth backend, live camera/audio demo. The archive is not proof of another project's runtime acceptance.
 
 ## Critical rules
